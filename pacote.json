@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.21.0",
+    "versao":  "1.22.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.27",
+                     "versao":  "0.28",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  799191,
-                     "sha256":  "f90696f0a2e1c60e1e2809d4f7529f0f114121c5945be419bc3a576b1f2d258e"
+                     "tamanho":  856200,
+                     "sha256":  "2d98f30d4fbdc1becc45233855f1ceb2010b59fff1c071babe837f9539ce8f0a"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,26 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.22.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Grupos, teleporte e personagem no servidor",
+                          "itens":  [
+                                        "Grupo: comando /party ou tecla End. Até 5 jogadores por grupo: acompanhe a vida de cada um e divida a experiência.",
+                                        "A experiência só é dividida entre quem bateu no monstro e com diferença de até 10 níveis. Quem fica parado não recebe.",
+                                        "Personagem guardado no servidor: cada conta nova começa do zero. Quem já joga mantém os itens e o progresso.",
+                                        "Teleporte: /tpa nome, /tpaceitar e /tpnegar. Casa: /sethome e /home. Cada uso custa 50 moedas de prata.",
+                                        "/back volta, de graça, ao lugar do último /tpa ou da última morte.",
+                                        "Dano de queda mais forte: começa acima de 10 blocos e cresce com a altura. O que anula a queda continua valendo.",
+                                        "Ferramentas agora seguem o Nível Base. Usá-las dá experiência, e os níveis antigos viraram experiência de Nível Base.",
+                                        "Janela do personagem: sugestão de atributos e talentos para cada estilo de jogo, com um botão para aplicar.",
+                                        "Texturas dos blocos: opção de usar um pacote do Minecraft que já esteja no computador. O visual padrão continua o mesmo.",
+                                        "Nomes e minimapa: de longe, só aparece quem está no seu grupo. O mapa da tecla M mostra todos.",
+                                        "Os efeitos dos itens dos outros jogadores, como o da picareta, agora aparecem para todos.",
+                                        "Corrigidos os pontos escuros que apareciam e sumiam na cabeça do personagem.",
+                                        "Todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
                       {
                           "versao":  "1.21.0",
                           "data":  "2026-12-30",
@@ -316,17 +336,6 @@
                                         "Ataques noturnos: colônias com pelo menos oito moradores e um guarda podem ser atacadas por goblins. Os demais se abrigam, os feridos se recuperam em casa e a vitória rende moedas no depósito.",
                                         "Cada profissão agora aparece com a sua ferramenta ou armadura.",
                                         "Painel de administração: atalhos para iniciar um ataque, amadurecer a lavoura e abastecer a colônia com comida.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.5.1",
-                          "data":  "2026-12-28",
-                          "titulo":  "Novo visual das mochilas",
-                          "itens":  [
-                                        "Mochilas com modelo 3D próprio nas costas: volume, tampa, bolsos, fivelas e alças no peito. Cada um dos cinco modelos tem o seu visual.",
-                                        "As mochilas Infernal e Celestial brilham no escuro.",
-                                        "A mochila acompanha o movimento do corpo e fica por cima da capa.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

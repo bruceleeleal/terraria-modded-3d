@@ -1,0 +1,335 @@
+{
+    "formato":  1,
+    "versao":  "1.20.0",
+    "data":  "2026-12-30",
+    "tmodloader":  "2026.10.3.1",
+    "mods":  [
+                 {
+                     "nome":  "TerraVoxel",
+                     "titulo":  "3D Terraria",
+                     "versao":  "0.1.146",
+                     "arquivo":  "mods/TerraVoxel.tmod",
+                     "tamanho":  4192579,
+                     "sha256":  "b24aa2e1b9e29a98cbfcb3022a589abdff25596c8be2020a11aa8362f403907a"
+                 },
+                 {
+                     "nome":  "Pro3D",
+                     "titulo":  "3D Terraria Pro",
+                     "versao":  "0.26",
+                     "arquivo":  "mods/Pro3D.tmod",
+                     "tamanho":  797512,
+                     "sha256":  "49fb99616544379f01fcb23ae5e63fa00d0f4d673341109d1afab522e64fa990"
+                 },
+                 {
+                     "nome":  "HighFPSSupport",
+                     "titulo":  "High FPS Support",
+                     "versao":  "0.6.6.5",
+                     "arquivo":  "mods/HighFPSSupport.tmod",
+                     "tamanho":  86996,
+                     "sha256":  "ae5fae62bc13fcd71129b8259d1499fdaaffc9f9ece48e392ff007bda4ae7bf1"
+                 },
+                 {
+                     "nome":  "BTitles",
+                     "titulo":  "Biome Titles",
+                     "versao":  "2.8.6.1",
+                     "arquivo":  "mods/BTitles.tmod",
+                     "tamanho":  298500,
+                     "sha256":  "1c1e1d1fdcc833288049f44ab0263b706ea5b66cc89e10febe0071fe551587ab"
+                 }
+             ],
+    "launcher":  {
+                     "versao":  "2.2.0",
+                     "arquivo":  "launcher/Dynamite-Terraria-Modded-3D.exe",
+                     "tamanho":  5289472,
+                     "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
+                 },
+    "novidades":  [
+                      {
+                          "versao":  "1.20.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Teste aberto, classe no chat e permissões",
+                          "itens":  [
+                                        "Teste aberto: o launcher agora é público e funciona sem código de acesso.",
+                                        "Chat: cada mensagem mostra o ícone e o nome da classe antes do nome de quem escreve.",
+                                        "Permissões: todos entram com a permissão padrão. O painel de administração (tecla K) é exclusivo da administração do servidor.",
+                                        "Para conversar no chat é preciso ter entrado na conta do servidor.",
+                                        "Pacote reduzido: 3D Terraria, 3D Terraria Pro, High FPS Support e Biome Titles. Itens dos mods que saíram ficam como itens não carregados.",
+                                        "Mundos, personagens e configurações são mantidos.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.19.1",
+                          "data":  "2026-12-30",
+                          "titulo":  "Launcher em janela",
+                          "itens":  [
+                                        "O launcher agora abre em janela. Para usar a tela inteira, aperte F11 ou use o botão no canto superior direito.",
+                                        "A preferência escolhida fica salva para as próximas vezes.",
+                                        "Mundos, personagens e configurações do jogo são mantidos."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.19.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Novo launcher e nova identidade",
+                          "itens":  [
+                                        "O servidor tem nome novo: Dynamite E-sports, Terraria Modded 3D, com logo próprio.",
+                                        "Launcher refeito, agora em tela inteira. A tecla F11 alterna entre tela inteira e janela.",
+                                        "Páginas novas: O mundo, com colônia, mapa, iluminação, mochilas e atalhos, e Classes, com os caminhos de talentos e as habilidades de cada uma.",
+                                        "Barra de carregamento do clique em Jogar até o menu do jogo, com cada etapa e o mod que está sendo carregado.",
+                                        "A página inicial mostra os seus mundos, os personagens e o tempo de jogo.",
+                                        "Créditos ao criador do mod original: 3D Terraria, por Jacob1Jacob2 (TerraVoxel). O nome aparece no launcher, na tela de conta do servidor e ao entrar no mundo.",
+                                        "Página de mods com a descrição e o autor de cada um, além dos links para a página e o Discord do 3D Terraria.",
+                                        "O launcher se atualiza sozinho. Mundos, personagens e configurações são mantidos.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.18.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "3D Terraria 0.1.146",
+                          "itens":  [
+                                        "O mod 3D Terraria passou da versão 0.1.137 para a 0.1.146, com as melhorias do autor. Todos os recursos do 3D Terraria Pro foram adaptados a ela.",
+                                        "Construtor de Casas novo: janela com todos os modelos, troca dos blocos de cada parte e cópia de até cinco casas construídas pelo jogador.",
+                                        "Bússola do Templo da Selva e Bússola Universal, que reúne todas as bússolas em um item só, na Oficina do Funileiro.",
+                                        "Câmera traseira opcional, que mostra o que está atrás do personagem. Ela acompanha a posição do minimapa.",
+                                        "Avisos de inimigo próximo agora trazem o nome e a distância. No multiplayer, a barra de vida dos outros jogadores aparece quando estão feridos.",
+                                        "Novas opções em Configurações 3D (tecla O): neblina, chuva e neve, itens que se juntam no chão e gasto do item que chama o chefe.",
+                                        "A corrida continua com resposta imediata ao comando.",
+                                        "Todos os textos novos do mod foram traduzidos para o português.",
+                                        "Mundos e personagens atuais continuam funcionando, sem nenhum passo adicional.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.17.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Barra e central de atalhos",
+                          "itens":  [
+                                        "Barra de atalhos na tela: cada recurso aparece com seu ícone e sua tecla (personagem, diário, mochila, colônia, mapa, terrenos, marcar lugar, minimapa, câmera, shader, administração e configurações 3D).",
+                                        "A tecla Alt solta o mouse: basta clicar em um ícone para abrir ou passar por cima para ver a explicação. Com o inventário aberto, a barra aparece na parte de baixo da tela.",
+                                        "Central de atalhos (tecla G): todos os recursos com descrição, em três abas.",
+                                        "Aba Teclas: troca de qualquer tecla com um clique, com aviso quando ela já estiver em uso.",
+                                        "Aba Ajustes: barra, shader, câmera, personagem, minimapa e mira em um só lugar, com aplicação imediata.",
+                                        "A barra pode mudar de lugar (arrastando), de tamanho, de número de colunas e de opacidade, mostrar os nomes ou ficar oculta. Cada ícone pode ser retirado individualmente.",
+                                        "Novas teclas: Vírgula abre a colônia e Ponto abre o mapa de terrenos.",
+                                        "A colônia pode ser consultada sem a prancheta na mão. Ao escolher uma construção, a prancheta que estiver no inventário vai para a mão automaticamente.",
+                                        "O mod TerraRPG Classes saiu do pacote, substituído pelo sistema próprio de classes e níveis. Itens que pertenciam a ele deixam de funcionar.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.16.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Classes e níveis",
+                          "itens":  [
+                                        "Sistema de classes: Guerreiro, Mago, Arqueiro, Pistoleiro e Invocador. A escolha é feita ao entrar no mundo e pode ser trocada quando quiser; cada classe guarda o próprio nível.",
+                                        "Níveis até 150: monstros e chefes concedem experiência, dividida conforme a contribuição de cada jogador no combate.",
+                                        "Personagem (tecla I): pontos de atributo a cada nível, talentos a cada três níveis em três caminhos por classe, com 15 habilidades especiais (teclas F, Q e Y).",
+                                        "Nível mínimo para usar armas, armaduras, acessórios e ferramentas. A descrição de cada item informa a classe e o nível exigidos. Peças acima do nível permanecem com o jogador, sem efeito até que ele alcance o necessário.",
+                                        "Quem já jogava começa no nível correspondente ao último chefe que derrotou.",
+                                        "A mira mostra o nível dos monstros, e o diário (tecla U) indica o nível recomendado para o próximo chefe.",
+                                        "Administração (tecla K, aba Personagem): ligar ou desligar o sistema no mundo e ajustar o ritmo da experiência.",
+                                        "Os valores desta primeira versão serão ajustados conforme o andamento das partidas.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.15.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Jornada individual",
+                          "itens":  [
+                                        "Cristais de vida individuais: cada jogador obtém o coração de cada cristal uma vez, e o cristal permanece no lugar para os demais. Cristais já minerados voltam a aparecer, exceto em terrenos marcados e colônias.",
+                                        "Diário do jogador (tecla U): registra os chefes derrotados por cada um e indica o próximo passo da jornada.",
+                                        "Recompensas por etapa: quem ajuda a derrotar um chefe avançado tem o prêmio guardado e o recebe ao concluir as etapas anteriores.",
+                                        "Monstros por região: perto de quem está no início da jornada nascem monstros do início. Os monstros avançados não atacam esses jogadores, a menos que sejam atacados.",
+                                        "Chefes: a vida acompanha a quantidade de participantes da luta, e a força de veteranos é ajustada quando alguém enfrenta aquele chefe pela primeira vez.",
+                                        "Chefes diferentes podem ser enfrentados ao mesmo tempo em lugares distantes.",
+                                        "Servidores maiores: entrada de jogadores sem interrupção para os demais, menor uso de rede e até 12 colônias por mundo, com limite de duas por jogador.",
+                                        "Administração: os comandos /conta jornada \u003cnome\u003e e /conta recomeco \u003cnome\u003e ajustam o diário de um jogador.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.14.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Tesouros individuais",
+                          "itens":  [
+                                        "Baús de exploração: cada jogador encontra o próprio tesouro no mesmo baú. O que um pega não falta para os outros, e o conteúdo é sorteado para cada um.",
+                                        "Baús trancados: cada jogador abre com a própria chave.",
+                                        "Esses baús não podem ser quebrados por picareta, explosão ou escavação, e também abrem em terrenos marcados por outros jogadores.",
+                                        "Um brilho dourado indica os baús que o jogador ainda não abriu, e a etiqueta da mira mostra a situação de cada um. O brilho pode ser desligado no painel (tecla L), em Info.",
+                                        "Mundos em andamento: baús de exploração já esvaziados voltam a ter tesouro para todos, exceto dentro de colônias e terrenos marcados.",
+                                        "Administração: o comando /conta tesouros \u003cnome\u003e renova os tesouros de um jogador.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.13.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Contas e terrenos protegidos",
+                          "itens":  [
+                                        "Contas: no primeiro acesso a um servidor é feito o registro, com senha. Nas próximas vezes, basta entrar com ela.",
+                                        "Terrenos: no mapa (tecla M), o botão Terrenos permite marcar áreas como suas. Nelas, só o dono e os aliados constroem, cavam e abrem baús.",
+                                        "Terrenos forçados: com Shift, o terreno marcado continua ativo mesmo com o dono desconectado. Plantas e árvores seguem crescendo.",
+                                        "Cada jogador escolhe a cor dos seus terrenos, o que os outros podem fazer neles e quem são os aliados. No minimapa aparecem só as cores.",
+                                        "Colônia: o chat avisa quando alguém entra ou sai de uma colônia, com o nome dela e do dono.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.12.1",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: cancelar obra restaura o terreno",
+                          "itens":  [
+                                        "Colônia: ao cancelar uma obra, tudo o que já tinha sido construído é retirado, o terreno volta a ser como era e o material retorna ao estoque.",
+                                        "Colônia: cancelar uma melhoria devolve o prédio ao nível anterior.",
+                                        "Colônia: ao remover um prédio pronto, é possível escolher entre demolir a construção ou deixá-la de pé.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.12.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: missões, expedições, botica e ordens da guarda",
+                          "itens":  [
+                                        "Colônia: moradores agora fazem pedidos com recompensa. Quem pediu aparece com um sinal sobre a cabeça, e a entrega é feita na nova aba Missões ou falando com a pessoa.",
+                                        "Colônia: a guarda pode partir em expedição para a mata, as cavernas, o deserto, a masmorra e o submundo, e volta com o que encontrou. Quanto melhor o treino e o equipamento, maior a chance de sucesso.",
+                                        "Colônia: nova oficina, a Botica. O boticário colhe ervas e prepara 18 poções. Uma poção de cura do depósito também ajuda a recuperar os feridos.",
+                                        "Colônia: ordens para os guardas. Na ficha de cada um é possível escolher espada, arco ou os dois, e mandar fazer ronda, ficar em um ponto ou acompanhar um jogador.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.11.1",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: linha de pesca refeita",
+                          "itens":  [
+                                        "Colônia: a linha do pescador agora é fina e contínua, sai da ponta da vara e acompanha o movimento do braço. A boia tem desenho novo e afunda quando o peixe puxa.",
+                                        "Em lagos pequenos, a boia cai mais longe da margem.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.11.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: várias por mundo, plantas próprias e famílias",
+                          "itens":  [
+                                        "Colônia: até três colônias no mesmo mundo, com pelo menos 200 blocos entre elas. Cada uma tem estoque, moradores, prédios, estradas e cargos próprios, e todas continuam trabalhando mesmo sem ninguém por perto. O botão Nova colônia fica no painel, as setas no alto trocam de uma para outra, e o dono pode mudar o nome.",
+                                        "Plantas próprias: copie qualquer construção sua para virar planta da colônia. Em Construir, abra Suas plantas, marque dois cantos no chão e escolha o nome. Todos no servidor podem usar a planta copiada.",
+                                        "Cargos: o dono da colônia escolhe, na aba Jogadores, quem é visitante, morador ou construtor, e pode passar a colônia adiante. Nas colônias já existentes nada muda até alguém clicar em Assumir a colônia.",
+                                        "Habilidades: cada morador pega prática na profissão e trabalha melhor com o tempo.",
+                                        "Famílias: moradores que dividem a casa podem formar um casal e ter filhos. As crianças vão à escola da Universidade e crescem com parte do talento dos pais.",
+                                        "Com mais de uma colônia, os avisos da conversa dizem de qual delas se trata, e o mapa mostra os prédios de todas.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.10.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: estradas e taverna",
+                          "itens":  [
+                                        "Colônia: estradas. Pelo painel, em Construir, o construtor abre ruas calçadas ligando todos os prédios, com postes de luz. Quem anda pela estrada vai 35% mais rápido, e cada prédio novo recebe a sua ligação automaticamente.",
+                                        "Taverna e nova profissão, taverneiro: ao entardecer, os moradores se reúnem para beber e conversar, o que melhora o ânimo da colônia.",
+                                        "Visitantes: viajantes chegam à taverna de tempos em tempos. Muitos têm talento para uma profissão e trabalham mais rápido nela. Um clique com o botão direito abre a ficha, onde é possível contratá-los com moedas de ouro.",
+                                        "A taverna tem três níveis: cada um traz mais mesas, mais ânimo, lugar para mais visitantes e espaço para mais moradores.",
+                                        "Mina: o minerador procura um lugar para a escada em uma área maior e não abre a mina no meio da estrada.",
+                                        "Painel de administração: abrir, refazer ou retirar as estradas na hora e chamar um visitante.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.9.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: muralhas, hospital e novos ataques",
+                          "itens":  [
+                                        "Colônia: a construção não depende mais de alguém por perto. Com qualquer jogador no servidor, em qualquer ponto do mapa, as obras, a mina, a lavoura e as entregas continuam.",
+                                        "Muralha: um botão no painel cerca a colônia inteira, com portões e torres nos cantos. Também é possível posicionar cada trecho manualmente. A muralha tem três níveis e é consertada pelo construtor após os ataques.",
+                                        "Torre de Vigia: o guarda atira do alto, com alcance maior, e avisa sobre um ataque com um minuto de antecedência, indicando a direção.",
+                                        "Quartel: os guardas treinam durante o dia e ficam até 50% mais fortes.",
+                                        "Hospital e nova profissão, curandeiro: os feridos são internados e se recuperam mais rápido. Os jogadores também recuperam vida lá dentro.",
+                                        "Quatro tipos de ataque: goblins, mortos-vivos, eterianos e piratas, com capitão e recompensas próprias. Os invasores procuram o portão; sem portão, derrubam a muralha.",
+                                        "Ataques longe dos jogadores são decididos pela força da defesa. Ao chegar no meio de um ataque, a luta continua normalmente.",
+                                        "Correção: uma obra podia ser erguida sobre o telhado de outra construção e soterrar o interior.",
+                                        "Correção: a escada de um prédio podia ser fechada pela obra vizinha.",
+                                        "Painel de administração: escolha do tipo de ataque e construção imediata das novas estruturas.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.8.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: oficinas, pedidos e restaurante",
+                          "itens":  [
+                                        "Colônia: quatro oficinas novas. A Ferraria faz barras, ferramentas, armaduras e kits de trabalho; a Serraria, móveis e itens de madeira; a Olaria, tijolos e fornalhas; e o Restaurante, as refeições.",
+                                        "Nova aba Oficinas no painel: escolha entre 61 receitas e faça o pedido. A colônia produz e o entregador leva até você. Com o botão direito, define-se uma quantidade mínima para manter no depósito.",
+                                        "As oficinas trabalham em conjunto: quando falta uma peça que outra oficina sabe fazer, ela é produzida antes.",
+                                        "Restaurante: os moradores passam a comer à mesa. Pratos melhores sustentam por mais tempo e melhoram o ânimo.",
+                                        "Novo Posto do Pescador, que precisa de água por perto, e nova Criação de Patos, com cercado, ovos, penas e carne.",
+                                        "Kits de trabalho: quem recebe o seu trabalha mais rápido, e o guarda fica mais forte. A entrega é automática.",
+                                        "Nova área de pesquisas, Oficinas, com três melhorias.",
+                                        "Seis profissões novas, com ferramentas e uniformes próprios.",
+                                        "Correção: o entregador podia ficar parado quando não havia caminho até a porta de um prédio.",
+                                        "Painel de administração: atalho para encher o depósito de ingredientes.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.7.0",
+                          "data":  "2026-12-29",
+                          "titulo":  "Colônia: melhorias, entregador e pesquisas",
+                          "itens":  [
+                                        "Colônia: os prédios agora podem ser melhorados até o nível 3. A construção ganha alvenaria, luminárias e mobília, e cada nível traz mais moradores, mais vagas de trabalho ou mais rendimento.",
+                                        "Novo posto Armazém, com entregador: ele busca a produção nos postos e leva ao depósito, para que os demais não parem de trabalhar.",
+                                        "Novo posto Universidade, com pesquisador: 12 pesquisas em quatro áreas (ofícios, obras, vida e defesa).",
+                                        "Ficha do morador: clique com o botão direito em um morador para ver saúde, ânimo e os motivos, trocar a profissão ou dispensar.",
+                                        "Ânimo da colônia: moradia, comida, segurança e pesquisas influenciam o ritmo de trabalho.",
+                                        "Painel da colônia redesenhado, com abas Construir, Prédios, Pesquisas e Depósito. Agora também é possível consertar e abandonar prédios.",
+                                        "Minimapa e mapa grande mostram os prédios da colônia. A opção pode ser desligada nas configurações do mapa.",
+                                        "Correção: a entrada das construções em terreno inclinado agora recebe um acesso em degraus, e os moradores chegam às casas caminhando.",
+                                        "Painel de administração: atalhos para melhorar todos os prédios e concluir pesquisas.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.6.0",
+                          "data":  "2026-12-28",
+                          "titulo":  "Colônia: fazenda, comida e guardas",
+                          "itens":  [
+                                        "Colônia: novo posto Fazenda. O fazendeiro prepara uma lavoura de trigo, planta, colhe e replanta sozinho.",
+                                        "Comida: os moradores se alimentam da colheita e, bem alimentados, trabalham mais rápido. Acima de oito moradores, novas pessoas só chegam se houver comida.",
+                                        "Dois itens novos: Trigo e Pão da Colônia, feito na fornalha com 3 trigos.",
+                                        "Colônia: novo posto de Guarda. Os guardas fazem ronda com espada ou arco e ficam mais fortes conforme o progresso do mundo.",
+                                        "Ataques noturnos: colônias com pelo menos oito moradores e um guarda podem ser atacadas por goblins. Os demais se abrigam, os feridos se recuperam em casa e a vitória rende moedas no depósito.",
+                                        "Cada profissão agora aparece com a sua ferramenta ou armadura.",
+                                        "Painel de administração: atalhos para iniciar um ataque, amadurecer a lavoura e abastecer a colônia com comida.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.5.1",
+                          "data":  "2026-12-28",
+                          "titulo":  "Novo visual das mochilas",
+                          "itens":  [
+                                        "Mochilas com modelo 3D próprio nas costas: volume, tampa, bolsos, fivelas e alças no peito. Cada um dos cinco modelos tem o seu visual.",
+                                        "As mochilas Infernal e Celestial brilham no escuro.",
+                                        "A mochila acompanha o movimento do corpo e fica por cima da capa.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
+                      {
+                          "versao":  "1.5.0",
+                          "data":  "2026-12-28",
+                          "titulo":  "Menu de administração, mochilas e ofícios da colônia",
+                          "itens":  [
+                                        "Menu de administração na tecla K, liberado para todos os jogadores: itens, criaturas, chefes, eventos, horário, clima, teleporte, modo deus, voo e multiplicadores de velocidade e dano.",
+                                        "Construção imediata na colônia: com a opção ligada no menu, a obra fica pronta em instantes, sem material e sem construtor.",
+                                        "Mochilas: cinco modelos, de 27 a 108 espaços, e oito melhorias, como coleta automática, ímã, fundição e primeiros socorros. Tecla X abre; vestida, aparece nas costas.",
+                                        "Colônia: ofícios de lenhador e minerador, com postos de trabalho próprios, replantio de árvores, mina com galerias e depósito.",
+                                        "Correção: obras não param mais quando há mato ou pedras soltas no lugar da fundação.",
+                                        "Em servidor, Imperatriz da Luz, Cervoclope e Betsy ainda não podem ser chamados pelo menu.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      }
+                  ]
+}

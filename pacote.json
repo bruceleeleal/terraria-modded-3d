@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.23.0",
+    "versao":  "1.24.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.29",
+                     "versao":  "0.30",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  862022,
-                     "sha256":  "dad860f4ad28d5aae406aeb0e9859dc77ec55d88048cf623b921e2b160b81f6e"
+                     "tamanho":  867803,
+                     "sha256":  "5ac3e3854e32db77552a255cdcd0ccf2dea558a74253039edff039f5c206858c"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,18 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.24.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Guia rápido e dicas na tela",
+                          "itens":  [
+                                        "Nova aba Guia na central de atalhos (tecla G): um resumo de níveis, ferramentas, grupo, teleporte, queda e terrenos.",
+                                        "O Guia mostra o nível pedido pelas principais picaretas e se o seu Nível Base já libera cada uma.",
+                                        "Dicas curtas aparecem na tela na hora certa, uma única vez cada.",
+                                        "As dicas podem ser desligadas em Ajustes, Barra de atalhos.",
+                                        "Todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
                       {
                           "versao":  "1.23.0",
                           "data":  "2026-12-30",
@@ -317,23 +329,6 @@
                                         "Correção: o entregador podia ficar parado quando não havia caminho até a porta de um prédio.",
                                         "Painel de administração: atalho para encher o depósito de ingredientes.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.7.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: melhorias, entregador e pesquisas",
-                          "itens":  [
-                                        "Colônia: os prédios agora podem ser melhorados até o nível 3. A construção ganha alvenaria, luminárias e mobília, e cada nível traz mais moradores, mais vagas de trabalho ou mais rendimento.",
-                                        "Novo posto Armazém, com entregador: ele busca a produção nos postos e leva ao depósito, para que os demais não parem de trabalhar.",
-                                        "Novo posto Universidade, com pesquisador: 12 pesquisas em quatro áreas (ofícios, obras, vida e defesa).",
-                                        "Ficha do morador: clique com o botão direito em um morador para ver saúde, ânimo e os motivos, trocar a profissão ou dispensar.",
-                                        "Ânimo da colônia: moradia, comida, segurança e pesquisas influenciam o ritmo de trabalho.",
-                                        "Painel da colônia redesenhado, com abas Construir, Prédios, Pesquisas e Depósito. Agora também é possível consertar e abandonar prédios.",
-                                        "Minimapa e mapa grande mostram os prédios da colônia. A opção pode ser desligada nas configurações do mapa.",
-                                        "Correção: a entrada das construções em terreno inclinado agora recebe um acesso em degraus, e os moradores chegam às casas caminhando.",
-                                        "Painel de administração: atalhos para melhorar todos os prédios e concluir pesquisas.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }
                   ]

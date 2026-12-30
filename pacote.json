@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.20.0",
+    "versao":  "1.21.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.26",
+                     "versao":  "0.27",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  797512,
-                     "sha256":  "49fb99616544379f01fcb23ae5e63fa00d0f4d673341109d1afab522e64fa990"
+                     "tamanho":  799191,
+                     "sha256":  "f90696f0a2e1c60e1e2809d4f7529f0f114121c5945be419bc3a576b1f2d258e"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,19 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.21.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Nível Base e Nível de Classe",
+                          "itens":  [
+                                        "Nível Base: sobe com a experiência de qualquer classe e não recomeça ao trocar. Libera ferramentas, armaduras e acessórios.",
+                                        "Nível de Classe: cada classe tem o seu, como antes. Libera as armas e dá os pontos e talentos.",
+                                        "A janela do personagem (tecla I) mostra os dois níveis, com a explicação de cada um ao passar o mouse.",
+                                        "A descrição de cada item informa qual dos dois níveis ele pede, em verde quando já é suficiente.",
+                                        "Quem já joga começa com o Nível Base igual ao da sua classe mais alta. Nenhum progresso é perdido.",
+                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
                       {
                           "versao":  "1.20.0",
                           "data":  "2026-12-30",
@@ -314,20 +327,6 @@
                                         "Mochilas com modelo 3D próprio nas costas: volume, tampa, bolsos, fivelas e alças no peito. Cada um dos cinco modelos tem o seu visual.",
                                         "As mochilas Infernal e Celestial brilham no escuro.",
                                         "A mochila acompanha o movimento do corpo e fica por cima da capa.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.5.0",
-                          "data":  "2026-12-28",
-                          "titulo":  "Menu de administração, mochilas e ofícios da colônia",
-                          "itens":  [
-                                        "Menu de administração na tecla K, liberado para todos os jogadores: itens, criaturas, chefes, eventos, horário, clima, teleporte, modo deus, voo e multiplicadores de velocidade e dano.",
-                                        "Construção imediata na colônia: com a opção ligada no menu, a obra fica pronta em instantes, sem material e sem construtor.",
-                                        "Mochilas: cinco modelos, de 27 a 108 espaços, e oito melhorias, como coleta automática, ímã, fundição e primeiros socorros. Tecla X abre; vestida, aparece nas costas.",
-                                        "Colônia: ofícios de lenhador e minerador, com postos de trabalho próprios, replantio de árvores, mina com galerias e depósito.",
-                                        "Correção: obras não param mais quando há mato ou pedras soltas no lugar da fundação.",
-                                        "Em servidor, Imperatriz da Luz, Cervoclope e Betsy ainda não podem ser chamados pelo menu.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

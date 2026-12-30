@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.22.0",
+    "versao":  "1.23.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.28",
+                     "versao":  "0.29",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  856200,
-                     "sha256":  "2d98f30d4fbdc1becc45233855f1ceb2010b59fff1c071babe837f9539ce8f0a"
+                     "tamanho":  862022,
+                     "sha256":  "dad860f4ad28d5aae406aeb0e9859dc77ec55d88048cf623b921e2b160b81f6e"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,18 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.23.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Convite de teleporte e novos preços",
+                          "itens":  [
+                                        "Novo comando /tpahere nome: convida um jogador a se teleportar até você.",
+                                        "Preços: /tpa e /tpahere custam 50 moedas de prata para quem usa o comando, e só quando o outro aceita.",
+                                        "/sethome custa 10 moedas de ouro. /home e /back são gratuitos.",
+                                        "O administrador pode expulsar ou banir jogadores pelo menu.",
+                                        "Todos precisam estar nesta versão, inclusive quem hospeda."
+                                    ]
+                      },
                       {
                           "versao":  "1.22.0",
                           "data":  "2026-12-30",
@@ -321,21 +333,6 @@
                                         "Minimapa e mapa grande mostram os prédios da colônia. A opção pode ser desligada nas configurações do mapa.",
                                         "Correção: a entrada das construções em terreno inclinado agora recebe um acesso em degraus, e os moradores chegam às casas caminhando.",
                                         "Painel de administração: atalhos para melhorar todos os prédios e concluir pesquisas.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.6.0",
-                          "data":  "2026-12-28",
-                          "titulo":  "Colônia: fazenda, comida e guardas",
-                          "itens":  [
-                                        "Colônia: novo posto Fazenda. O fazendeiro prepara uma lavoura de trigo, planta, colhe e replanta sozinho.",
-                                        "Comida: os moradores se alimentam da colheita e, bem alimentados, trabalham mais rápido. Acima de oito moradores, novas pessoas só chegam se houver comida.",
-                                        "Dois itens novos: Trigo e Pão da Colônia, feito na fornalha com 3 trigos.",
-                                        "Colônia: novo posto de Guarda. Os guardas fazem ronda com espada ou arco e ficam mais fortes conforme o progresso do mundo.",
-                                        "Ataques noturnos: colônias com pelo menos oito moradores e um guarda podem ser atacadas por goblins. Os demais se abrigam, os feridos se recuperam em casa e a vitória rende moedas no depósito.",
-                                        "Cada profissão agora aparece com a sua ferramenta ou armadura.",
-                                        "Painel de administração: atalhos para iniciar um ataque, amadurecer a lavoura e abastecer a colônia com comida.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

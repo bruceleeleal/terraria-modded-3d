@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.24.0",
+    "versao":  "1.25.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.30",
+                     "versao":  "0.31",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  867803,
-                     "sha256":  "5ac3e3854e32db77552a255cdcd0ccf2dea558a74253039edff039f5c206858c"
+                     "tamanho":  892252,
+                     "sha256":  "5cee7e4783d4ac4a209635f105a3a5baa10ba943cac668b49e46dcfa1467aa14"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,20 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.25.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Lobby, portais e Mundo Difícil",
+                          "itens":  [
+                                        "Novo lobby protegido: uma ilha no céu onde todos começam. Ninguém quebra, constrói nem explode nada ali.",
+                                        "Dois portais no lobby: um para o Mundo Normal e outro para o novo Mundo Difícil.",
+                                        "O portal do Mundo Difícil só abre para quem já derrotou a Parede de Carne. Vale por jogador.",
+                                        "Conta, níveis, itens e diário são os mesmos nos dois mundos.",
+                                        "Terrenos, colônia e casa: um por jogador, somando os dois mundos. /home leva ao mundo onde a casa está.",
+                                        "Novo comando /lobby, gratuito.",
+                                        "Todos precisam estar nesta versão."
+                                    ]
+                      },
                       {
                           "versao":  "1.24.0",
                           "data":  "2026-12-30",
@@ -310,24 +324,6 @@
                                         "Correção: uma obra podia ser erguida sobre o telhado de outra construção e soterrar o interior.",
                                         "Correção: a escada de um prédio podia ser fechada pela obra vizinha.",
                                         "Painel de administração: escolha do tipo de ataque e construção imediata das novas estruturas.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.8.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: oficinas, pedidos e restaurante",
-                          "itens":  [
-                                        "Colônia: quatro oficinas novas. A Ferraria faz barras, ferramentas, armaduras e kits de trabalho; a Serraria, móveis e itens de madeira; a Olaria, tijolos e fornalhas; e o Restaurante, as refeições.",
-                                        "Nova aba Oficinas no painel: escolha entre 61 receitas e faça o pedido. A colônia produz e o entregador leva até você. Com o botão direito, define-se uma quantidade mínima para manter no depósito.",
-                                        "As oficinas trabalham em conjunto: quando falta uma peça que outra oficina sabe fazer, ela é produzida antes.",
-                                        "Restaurante: os moradores passam a comer à mesa. Pratos melhores sustentam por mais tempo e melhoram o ânimo.",
-                                        "Novo Posto do Pescador, que precisa de água por perto, e nova Criação de Patos, com cercado, ovos, penas e carne.",
-                                        "Kits de trabalho: quem recebe o seu trabalha mais rápido, e o guarda fica mais forte. A entrega é automática.",
-                                        "Nova área de pesquisas, Oficinas, com três melhorias.",
-                                        "Seis profissões novas, com ferramentas e uniformes próprios.",
-                                        "Correção: o entregador podia ficar parado quando não havia caminho até a porta de um prédio.",
-                                        "Painel de administração: atalho para encher o depósito de ingredientes.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
                                     ]
                       }

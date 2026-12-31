@@ -1,7 +1,7 @@
 {
     "formato":  1,
-    "versao":  "1.30.0",
-    "data":  "2026-12-30",
+    "versao":  "1.31.0",
+    "data":  "2026-12-31",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
                  {
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.38",
+                     "versao":  "0.39",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1352172,
-                     "sha256":  "2ff8c646dbc0fa077edc2d9b62154ece5c3e92eefa045945d27cfa4b1d2fdc60"
+                     "tamanho":  1357518,
+                     "sha256":  "02fbd4f6c09b8d37f103c1bb9be5cbd31299959a36f9ca4131dcf0d69dd6ee47"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,16 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.31.0",
+                          "data":  "2026-12-31",
+                          "titulo":  "Correção do fechamento ao desligar o fone e convite de grupo mais fácil",
+                          "itens":  [
+                                        "Corrigido: o jogo fechava sozinho quando o fone sem fio desligava ou a saída de som do computador mudava. Agora o som passa para a nova saída e o jogo continua.",
+                                        "Ao receber um convite de grupo, o aviso mostra a tecla que abre o menu, onde basta clicar em Aceitar.",
+                                        "A lista de texturas agora também encontra o Minecraft instalado por outros launchers."
+                                    ]
+                      },
                       {
                           "versao":  "1.30.0",
                           "data":  "2026-12-30",
@@ -310,22 +320,6 @@
                                         "A mira mostra o nível dos monstros, e o diário (tecla U) indica o nível recomendado para o próximo chefe.",
                                         "Administração (tecla K, aba Personagem): ligar ou desligar o sistema no mundo e ajustar o ritmo da experiência.",
                                         "Os valores desta primeira versão serão ajustados conforme o andamento das partidas.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.15.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Jornada individual",
-                          "itens":  [
-                                        "Cristais de vida individuais: cada jogador obtém o coração de cada cristal uma vez, e o cristal permanece no lugar para os demais. Cristais já minerados voltam a aparecer, exceto em terrenos marcados e colônias.",
-                                        "Diário do jogador (tecla U): registra os chefes derrotados por cada um e indica o próximo passo da jornada.",
-                                        "Recompensas por etapa: quem ajuda a derrotar um chefe avançado tem o prêmio guardado e o recebe ao concluir as etapas anteriores.",
-                                        "Monstros por região: perto de quem está no início da jornada nascem monstros do início. Os monstros avançados não atacam esses jogadores, a menos que sejam atacados.",
-                                        "Chefes: a vida acompanha a quantidade de participantes da luta, e a força de veteranos é ajustada quando alguém enfrenta aquele chefe pela primeira vez.",
-                                        "Chefes diferentes podem ser enfrentados ao mesmo tempo em lugares distantes.",
-                                        "Servidores maiores: entrada de jogadores sem interrupção para os demais, menor uso de rede e até 12 colônias por mundo, com limite de duas por jogador.",
-                                        "Administração: os comandos /conta jornada \u003cnome\u003e e /conta recomeco \u003cnome\u003e ajustam o diário de um jogador.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

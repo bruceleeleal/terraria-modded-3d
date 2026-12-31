@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.32.0",
+    "versao":  "1.33.0",
     "data":  "2026-12-31",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.40",
+                     "versao":  "0.41",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1382239,
-                     "sha256":  "79fd91fd862e69289709f4d9d7955925f6703f979314f109e460a84f47c8fa88"
+                     "tamanho":  1383403,
+                     "sha256":  "dce6a6cf28c4af73b82b7f7ef2541945e397150b2e50feee4a9f029afb7eaf2f"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,16 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.33.0",
+                          "data":  "2026-12-31",
+                          "titulo":  "Revisão dos acessórios",
+                          "itens":  [
+                                        "A descrição de armas e acessórios de outra classe agora mostra a habilidade certa. Exemplo: item de Mago pede Magia.",
+                                        "Acessórios de ioiô são do Guerreiro, os de sentinela são do Invocador e a Luneta do Fuzil é do Arqueiro e do Pistoleiro.",
+                                        "Um acessório fabricado a partir de outros não pede mais um nível menor que o das peças usadas."
+                                    ]
+                      },
                       {
                           "versao":  "1.32.0",
                           "data":  "2026-12-31",
@@ -296,23 +306,6 @@
                                         "A corrida continua com resposta imediata ao comando.",
                                         "Todos os textos novos do mod foram traduzidos para o português.",
                                         "Mundos e personagens atuais continuam funcionando, sem nenhum passo adicional.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.17.0",
-                          "data":  "2026-12-30",
-                          "titulo":  "Barra e central de atalhos",
-                          "itens":  [
-                                        "Barra de atalhos na tela: cada recurso aparece com seu ícone e sua tecla (personagem, diário, mochila, colônia, mapa, terrenos, marcar lugar, minimapa, câmera, shader, administração e configurações 3D).",
-                                        "A tecla Alt solta o mouse: basta clicar em um ícone para abrir ou passar por cima para ver a explicação. Com o inventário aberto, a barra aparece na parte de baixo da tela.",
-                                        "Central de atalhos (tecla G): todos os recursos com descrição, em três abas.",
-                                        "Aba Teclas: troca de qualquer tecla com um clique, com aviso quando ela já estiver em uso.",
-                                        "Aba Ajustes: barra, shader, câmera, personagem, minimapa e mira em um só lugar, com aplicação imediata.",
-                                        "A barra pode mudar de lugar (arrastando), de tamanho, de número de colunas e de opacidade, mostrar os nomes ou ficar oculta. Cada ícone pode ser retirado individualmente.",
-                                        "Novas teclas: Vírgula abre a colônia e Ponto abre o mapa de terrenos.",
-                                        "A colônia pode ser consultada sem a prancheta na mão. Ao escolher uma construção, a prancheta que estiver no inventário vai para a mão automaticamente.",
-                                        "O mod TerraRPG Classes saiu do pacote, substituído pelo sistema próprio de classes e níveis. Itens que pertenciam a ele deixam de funcionar.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

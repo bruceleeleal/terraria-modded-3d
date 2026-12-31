@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.25.0",
+    "versao":  "1.26.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.31",
+                     "versao":  "0.32",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  892252,
-                     "sha256":  "5cee7e4783d4ac4a209635f105a3a5baa10ba943cac668b49e46dcfa1467aa14"
+                     "tamanho":  1309924,
+                     "sha256":  "ecc99c439d1d41f86ab5b8acf6235d30a5559cd86a4cb406159d8da74879183f"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,19 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.26.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Imperatriz da Luz",
+                          "itens":  [
+                                        "Imperatriz da Luz refeita: rosto, coroa, armadura de cristal e quatro asas que batem, com as cores do arco-íris em movimento.",
+                                        "Todos os golpes dela ganharam efeitos: raios que perseguem, avanço com aviso, dança do sol, arco-íris eterno e lanças de luz.",
+                                        "De dia ela fica com as asas douradas, e qualquer golpe dela mata na hora, como no Terraria.",
+                                        "A Imperatriz agora também existe nos servidores. À noite, depois da Plantera, procure a borboleta dela na Santificação do Mundo Difícil.",
+                                        "Todos que lutam recebem a Bolsa do Tesouro nos modos Especialista e Mestre.",
+                                        "Todos precisam estar nesta versão."
+                                    ]
+                      },
                       {
                           "versao":  "1.25.0",
                           "data":  "2026-12-30",
@@ -306,24 +319,6 @@
                                         "A taverna tem três níveis: cada um traz mais mesas, mais ânimo, lugar para mais visitantes e espaço para mais moradores.",
                                         "Mina: o minerador procura um lugar para a escada em uma área maior e não abre a mina no meio da estrada.",
                                         "Painel de administração: abrir, refazer ou retirar as estradas na hora e chamar um visitante.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.9.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: muralhas, hospital e novos ataques",
-                          "itens":  [
-                                        "Colônia: a construção não depende mais de alguém por perto. Com qualquer jogador no servidor, em qualquer ponto do mapa, as obras, a mina, a lavoura e as entregas continuam.",
-                                        "Muralha: um botão no painel cerca a colônia inteira, com portões e torres nos cantos. Também é possível posicionar cada trecho manualmente. A muralha tem três níveis e é consertada pelo construtor após os ataques.",
-                                        "Torre de Vigia: o guarda atira do alto, com alcance maior, e avisa sobre um ataque com um minuto de antecedência, indicando a direção.",
-                                        "Quartel: os guardas treinam durante o dia e ficam até 50% mais fortes.",
-                                        "Hospital e nova profissão, curandeiro: os feridos são internados e se recuperam mais rápido. Os jogadores também recuperam vida lá dentro.",
-                                        "Quatro tipos de ataque: goblins, mortos-vivos, eterianos e piratas, com capitão e recompensas próprias. Os invasores procuram o portão; sem portão, derrubam a muralha.",
-                                        "Ataques longe dos jogadores são decididos pela força da defesa. Ao chegar no meio de um ataque, a luta continua normalmente.",
-                                        "Correção: uma obra podia ser erguida sobre o telhado de outra construção e soterrar o interior.",
-                                        "Correção: a escada de um prédio podia ser fechada pela obra vizinha.",
-                                        "Painel de administração: escolha do tipo de ataque e construção imediata das novas estruturas.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
                                     ]
                       }

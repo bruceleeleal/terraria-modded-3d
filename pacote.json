@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.28.0",
+    "versao":  "1.29.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.36",
+                     "versao":  "0.37",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1330089,
-                     "sha256":  "3d338f99359d02be52cc01a946b50d90e99d6674673781b0e2a0172762a48919"
+                     "tamanho":  1333953,
+                     "sha256":  "a5c66ab083859ac4c020cc8ae6695d3f7408ebf75b65d59cb1837f2bdd71b3d6"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,18 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.29.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Habilidades com imagens e entrada direta no 3D",
+                          "itens":  [
+                                        "Personagem: clique em uma habilidade para ver tudo o que ela libera, com a imagem, a força e o nível de cada item.",
+                                        "Personagem: a lista de próximos itens agora mostra a imagem de cada um.",
+                                        "Entrada: uma tela de carregamento cobre o tempo até o mundo 3D ficar pronto. O jogo em 2D não aparece mais.",
+                                        "Entrada: o servidor prepara o mundo 3D ao ligar, e a primeira pessoa a entrar espera menos.",
+                                        "Correção: o personagem de quem tinha dados de mods desinstalados podia não ser salvo no servidor."
+                                    ]
+                      },
                       {
                           "versao":  "1.28.0",
                           "data":  "2026-12-30",
@@ -313,19 +325,6 @@
                                         "Um brilho dourado indica os baús que o jogador ainda não abriu, e a etiqueta da mira mostra a situação de cada um. O brilho pode ser desligado no painel (tecla L), em Info.",
                                         "Mundos em andamento: baús de exploração já esvaziados voltam a ter tesouro para todos, exceto dentro de colônias e terrenos marcados.",
                                         "Administração: o comando /conta tesouros \u003cnome\u003e renova os tesouros de um jogador.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.13.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Contas e terrenos protegidos",
-                          "itens":  [
-                                        "Contas: no primeiro acesso a um servidor é feito o registro, com senha. Nas próximas vezes, basta entrar com ela.",
-                                        "Terrenos: no mapa (tecla M), o botão Terrenos permite marcar áreas como suas. Nelas, só o dono e os aliados constroem, cavam e abrem baús.",
-                                        "Terrenos forçados: com Shift, o terreno marcado continua ativo mesmo com o dono desconectado. Plantas e árvores seguem crescendo.",
-                                        "Cada jogador escolhe a cor dos seus terrenos, o que os outros podem fazer neles e quem são os aliados. No minimapa aparecem só as cores.",
-                                        "Colônia: o chat avisa quando alguém entra ou sai de uma colônia, com o nome dela e do dono.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

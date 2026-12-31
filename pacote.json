@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.27.1",
+    "versao":  "1.27.2",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.33",
+                     "versao":  "0.34",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1327701,
-                     "sha256":  "d614f5b84d0b72d1c726253b7b8cbccca502a025d86135a191d2e7254624e8f6"
+                     "tamanho":  1327669,
+                     "sha256":  "81d592fe4f28564a318f7ec9ea8aaead4138b3e45b203f2d304040ccc7a2ebd6"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,17 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.27.2",
+                          "data":  "2026-12-30",
+                          "titulo":  "Novo ritmo das profissões",
+                          "itens":  [
+                                        "As profissões ficaram bem mais demoradas. A Picareta Derretida, última do pré-hard, agora pede cerca de 10 horas de mineração contínua.",
+                                        "Corte de Lenha, Construção, Pescaria, Eletricista, Pintura e Agricultura foram ajustadas ao novo ritmo.",
+                                        "Nenhum nível já conquistado foi alterado.",
+                                        "Todos precisam estar nesta versão."
+                                    ]
+                      },
                       {
                           "versao":  "1.27.1",
                           "data":  "2026-12-30",
@@ -314,16 +325,6 @@
                                         "Colônia: a guarda pode partir em expedição para a mata, as cavernas, o deserto, a masmorra e o submundo, e volta com o que encontrou. Quanto melhor o treino e o equipamento, maior a chance de sucesso.",
                                         "Colônia: nova oficina, a Botica. O boticário colhe ervas e prepara 18 poções. Uma poção de cura do depósito também ajuda a recuperar os feridos.",
                                         "Colônia: ordens para os guardas. Na ficha de cada um é possível escolher espada, arco ou os dois, e mandar fazer ronda, ficar em um ponto ou acompanhar um jogador.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.11.1",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: linha de pesca refeita",
-                          "itens":  [
-                                        "Colônia: a linha do pescador agora é fina e contínua, sai da ponta da vara e acompanha o movimento do braço. A boia tem desenho novo e afunda quando o peixe puxa.",
-                                        "Em lagos pequenos, a boia cai mais longe da margem.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

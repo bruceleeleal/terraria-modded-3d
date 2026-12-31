@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.34.0",
+    "versao":  "1.35.0",
     "data":  "2026-12-31",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.42",
+                     "versao":  "0.43",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1384374,
-                     "sha256":  "4f0c177b46b7ebad76a9b188e0bfbcbc0f34b46cb51f117dbcc010fd0ecf49d2"
+                     "tamanho":  1392984,
+                     "sha256":  "401d750629a462c3dfe498fd803d201ff4ebfad3af87f3636e531c65aea5b8f0"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,19 @@
                      "sha256":  "c58f190bded57f9449ff67c924a5d11cbc96849f5bf8c067611f2e8c95c94673"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.35.0",
+                          "data":  "2026-12-31",
+                          "titulo":  "Colônia: ofícios revistos",
+                          "itens":  [
+                                        "Os peixes do pescador agora ficam no baú da casa dele. Abra o baú para ver e pegar; sempre sobra uma parte ali, e só o excedente vai para o Armazém.",
+                                        "Quando o pescador fisga, o peixe aparece saindo da água.",
+                                        "O Armazém agora usa baús, e abrir um deles mostra tudo o que a colônia guardou. Os caixotes voltaram a ser o que são no Terraria: o pescador pode fisgar um, e ele é aberto com o botão direito no inventário.",
+                                        "Ferreiro, carpinteiro, pedreiro, cozinheiro, boticário e pesquisador trabalham junto aos móveis do seu ofício, virados para eles.",
+                                        "O entregador leva cargas maiores e passa por todos os postos, sem esquecer nenhum.",
+                                        "Quem está trabalhando não para mais no meio do serviço para conversar."
+                                    ]
+                      },
                       {
                           "versao":  "1.34.0",
                           "data":  "2026-12-31",
@@ -285,22 +298,6 @@
                                         "O launcher agora abre em janela. Para usar a tela inteira, aperte F11 ou use o botão no canto superior direito.",
                                         "A preferência escolhida fica salva para as próximas vezes.",
                                         "Mundos, personagens e configurações do jogo são mantidos."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.19.0",
-                          "data":  "2026-12-30",
-                          "titulo":  "Novo launcher e nova identidade",
-                          "itens":  [
-                                        "O servidor tem nome novo: Dynamite E-sports, Terraria Modded 3D, com logo próprio.",
-                                        "Launcher refeito, agora em tela inteira. A tecla F11 alterna entre tela inteira e janela.",
-                                        "Páginas novas: O mundo, com colônia, mapa, iluminação, mochilas e atalhos, e Classes, com os caminhos de talentos e as habilidades de cada uma.",
-                                        "Barra de carregamento do clique em Jogar até o menu do jogo, com cada etapa e o mod que está sendo carregado.",
-                                        "A página inicial mostra os seus mundos, os personagens e o tempo de jogo.",
-                                        "Créditos ao criador do mod original: 3D Terraria, por Jacob1Jacob2 (TerraVoxel). O nome aparece no launcher, na tela de conta do servidor e ao entrar no mundo.",
-                                        "Página de mods com a descrição e o autor de cada um, além dos links para a página e o Discord do 3D Terraria.",
-                                        "O launcher se atualiza sozinho. Mundos, personagens e configurações são mantidos.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }
                   ]

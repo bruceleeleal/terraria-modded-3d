@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.27.3",
+    "versao":  "1.28.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.35",
+                     "versao":  "0.36",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1327697,
-                     "sha256":  "7406031dbc1873e08a08436693f051b056b5355f06ddfb867ae86155510c3106"
+                     "tamanho":  1330089,
+                     "sha256":  "3d338f99359d02be52cc01a946b50d90e99d6674673781b0e2a0172762a48919"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,19 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.28.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Diário com todos os chefes",
+                          "itens":  [
+                                        "O diário agora mostra os 28 chefes que podem ser enfrentados no servidor. Antes eram 15.",
+                                        "Imperatriz da Luz entrou nos opcionais. Devorador de Mundos e Cérebro de Cthulhu agora têm cartões separados.",
+                                        "Nova seção com os chefes de eventos: Lua de Abóbora, Lua Congelada, piratas, marcianos e as quatro colunas celestiais.",
+                                        "Passe o mouse sobre um chefe para ver como encontrá-lo e o nível recomendado.",
+                                        "As vitórias já registradas continuam no diário. Os chefes novos contam a partir desta versão.",
+                                        "Todos precisam estar nesta versão."
+                                    ]
+                      },
                       {
                           "versao":  "1.27.3",
                           "data":  "2026-12-30",
@@ -313,17 +326,6 @@
                                         "Terrenos forçados: com Shift, o terreno marcado continua ativo mesmo com o dono desconectado. Plantas e árvores seguem crescendo.",
                                         "Cada jogador escolhe a cor dos seus terrenos, o que os outros podem fazer neles e quem são os aliados. No minimapa aparecem só as cores.",
                                         "Colônia: o chat avisa quando alguém entra ou sai de uma colônia, com o nome dela e do dono.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.12.1",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: cancelar obra restaura o terreno",
-                          "itens":  [
-                                        "Colônia: ao cancelar uma obra, tudo o que já tinha sido construído é retirado, o terreno volta a ser como era e o material retorna ao estoque.",
-                                        "Colônia: cancelar uma melhoria devolve o prédio ao nível anterior.",
-                                        "Colônia: ao remover um prédio pronto, é possível escolher entre demolir a construção ou deixá-la de pé.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

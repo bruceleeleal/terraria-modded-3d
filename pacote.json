@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.33.0",
+    "versao":  "1.34.0",
     "data":  "2026-12-31",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.41",
+                     "versao":  "0.42",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1383403,
-                     "sha256":  "dce6a6cf28c4af73b82b7f7ef2541945e397150b2e50feee4a9f029afb7eaf2f"
+                     "tamanho":  1384374,
+                     "sha256":  "4f0c177b46b7ebad76a9b188e0bfbcbc0f34b46cb51f117dbcc010fd0ecf49d2"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -38,12 +38,23 @@
                  }
              ],
     "launcher":  {
-                     "versao":  "2.2.0",
-                     "arquivo":  "launcher/Dynamite-Terraria-Modded-3D.exe",
-                     "tamanho":  5289472,
-                     "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
+                     "versao":  "2.3.0",
+                     "arquivo":  "launcher/Terrarium-Craft-RPG.exe",
+                     "tamanho":  6144000,
+                     "sha256":  "c58f190bded57f9449ff67c924a5d11cbc96849f5bf8c067611f2e8c95c94673"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.34.0",
+                          "data":  "2026-12-31",
+                          "titulo":  "Terrarium Craft - RPG",
+                          "itens":  [
+                                        "O servidor tem novo nome: Terrarium Craft - RPG. Personagens, itens, níveis e mundos continuam os mesmos.",
+                                        "Launcher com nova identidade, novas imagens e as páginas Habilidades, Lobby e dois mundos, e Grupo e viagens.",
+                                        "O atalho da área de trabalho muda de nome sozinho.",
+                                        "Novo letreiro no lobby e nova tela de entrada."
+                                    ]
+                      },
                       {
                           "versao":  "1.33.0",
                           "data":  "2026-12-31",
@@ -289,23 +300,6 @@
                                         "Créditos ao criador do mod original: 3D Terraria, por Jacob1Jacob2 (TerraVoxel). O nome aparece no launcher, na tela de conta do servidor e ao entrar no mundo.",
                                         "Página de mods com a descrição e o autor de cada um, além dos links para a página e o Discord do 3D Terraria.",
                                         "O launcher se atualiza sozinho. Mundos, personagens e configurações são mantidos.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.18.0",
-                          "data":  "2026-12-30",
-                          "titulo":  "3D Terraria 0.1.146",
-                          "itens":  [
-                                        "O mod 3D Terraria passou da versão 0.1.137 para a 0.1.146, com as melhorias do autor. Todos os recursos do 3D Terraria Pro foram adaptados a ela.",
-                                        "Construtor de Casas novo: janela com todos os modelos, troca dos blocos de cada parte e cópia de até cinco casas construídas pelo jogador.",
-                                        "Bússola do Templo da Selva e Bússola Universal, que reúne todas as bússolas em um item só, na Oficina do Funileiro.",
-                                        "Câmera traseira opcional, que mostra o que está atrás do personagem. Ela acompanha a posição do minimapa.",
-                                        "Avisos de inimigo próximo agora trazem o nome e a distância. No multiplayer, a barra de vida dos outros jogadores aparece quando estão feridos.",
-                                        "Novas opções em Configurações 3D (tecla O): neblina, chuva e neve, itens que se juntam no chão e gasto do item que chama o chefe.",
-                                        "A corrida continua com resposta imediata ao comando.",
-                                        "Todos os textos novos do mod foram traduzidos para o português.",
-                                        "Mundos e personagens atuais continuam funcionando, sem nenhum passo adicional.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.27.0",
+    "versao":  "1.27.1",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.32",
+                     "versao":  "0.33",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1309924,
-                     "sha256":  "ecc99c439d1d41f86ab5b8acf6235d30a5559cd86a4cb406159d8da74879183f"
+                     "tamanho":  1327701,
+                     "sha256":  "d614f5b84d0b72d1c726253b7b8cbccca502a025d86135a191d2e7254624e8f6"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,23 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.27.1",
+                          "data":  "2026-12-30",
+                          "titulo":  "Habilidades e profissões",
+                          "itens":  [
+                                        "Correção: a versão 1.27.0 saiu sem o arquivo novo do mod. As habilidades e profissões chegam nesta.",
+                                        "Habilidades de combate: Ataque, Força, Defesa, Alcance, Magia e Invocação crescem com a luta e liberam armas e armaduras.",
+                                        "Profissões: Corte de Lenha, Mineração, Construção, Pescaria, Ferramenteiro, Eletricista, Pintura e Agricultura crescem com o uso.",
+                                        "O Nível de Combate substitui o Nível Base. Ele aparece sobre a cabeça e nenhum item depende dele.",
+                                        "Machados, picaretas, martelos, varas e redes de insetos pedem o nível da própria profissão. Acessórios pedem a habilidade principal da classe.",
+                                        "Capturar criaturas com a rede também treina a Pescaria.",
+                                        "Quem já jogava mantém o progresso: os níveis antigos viraram níveis de habilidade.",
+                                        "Nova janela do personagem, com as abas Combate e Profissões, e avisos de XP no canto da tela.",
+                                        "Na mesma janela é possível ocultar o menu [G], os avisos de XP e a barra de nível.",
+                                        "Todos precisam estar nesta versão."
+                                    ]
+                      },
                       {
                           "versao":  "1.27.0",
                           "data":  "2026-12-30",
@@ -308,20 +325,6 @@
                                         "Colônia: a linha do pescador agora é fina e contínua, sai da ponta da vara e acompanha o movimento do braço. A boia tem desenho novo e afunda quando o peixe puxa.",
                                         "Em lagos pequenos, a boia cai mais longe da margem.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.11.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: várias por mundo, plantas próprias e famílias",
-                          "itens":  [
-                                        "Colônia: até três colônias no mesmo mundo, com pelo menos 200 blocos entre elas. Cada uma tem estoque, moradores, prédios, estradas e cargos próprios, e todas continuam trabalhando mesmo sem ninguém por perto. O botão Nova colônia fica no painel, as setas no alto trocam de uma para outra, e o dono pode mudar o nome.",
-                                        "Plantas próprias: copie qualquer construção sua para virar planta da colônia. Em Construir, abra Suas plantas, marque dois cantos no chão e escolha o nome. Todos no servidor podem usar a planta copiada.",
-                                        "Cargos: o dono da colônia escolhe, na aba Jogadores, quem é visitante, morador ou construtor, e pode passar a colônia adiante. Nas colônias já existentes nada muda até alguém clicar em Assumir a colônia.",
-                                        "Habilidades: cada morador pega prática na profissão e trabalha melhor com o tempo.",
-                                        "Famílias: moradores que dividem a casa podem formar um casal e ter filhos. As crianças vão à escola da Universidade e crescem com parte do talento dos pais.",
-                                        "Com mais de uma colônia, os avisos da conversa dizem de qual delas se trata, e o mapa mostra os prédios de todas.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
                                     ]
                       }
                   ]

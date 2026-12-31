@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.26.0",
+    "versao":  "1.27.0",
     "data":  "2026-12-30",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -44,6 +44,22 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.27.0",
+                          "data":  "2026-12-30",
+                          "titulo":  "Habilidades e profissões",
+                          "itens":  [
+                                        "Habilidades de combate: Ataque, Força, Defesa, Alcance, Magia e Invocação crescem com a luta e liberam armas e armaduras.",
+                                        "Profissões: Corte de Lenha, Mineração, Construção, Pescaria, Ferramenteiro, Eletricista, Pintura e Agricultura crescem com o uso.",
+                                        "O Nível de Combate substitui o Nível Base. Ele aparece sobre a cabeça e nenhum item depende dele.",
+                                        "Machados, picaretas, martelos, varas e redes de insetos pedem o nível da própria profissão. Acessórios pedem a habilidade principal da classe.",
+                                        "Capturar criaturas com a rede também treina a Pescaria.",
+                                        "Quem já jogava mantém o progresso: os níveis antigos viraram níveis de habilidade.",
+                                        "Nova janela do personagem, com as abas Combate e Profissões, e avisos de XP no canto da tela.",
+                                        "Na mesma janela é possível ocultar o menu [G], os avisos de XP e a barra de nível.",
+                                        "Todos precisam estar nesta versão."
+                                    ]
+                      },
                       {
                           "versao":  "1.26.0",
                           "data":  "2026-12-30",
@@ -305,20 +321,6 @@
                                         "Habilidades: cada morador pega prática na profissão e trabalha melhor com o tempo.",
                                         "Famílias: moradores que dividem a casa podem formar um casal e ter filhos. As crianças vão à escola da Universidade e crescem com parte do talento dos pais.",
                                         "Com mais de uma colônia, os avisos da conversa dizem de qual delas se trata, e o mapa mostra os prédios de todas.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.10.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Colônia: estradas e taverna",
-                          "itens":  [
-                                        "Colônia: estradas. Pelo painel, em Construir, o construtor abre ruas calçadas ligando todos os prédios, com postes de luz. Quem anda pela estrada vai 35% mais rápido, e cada prédio novo recebe a sua ligação automaticamente.",
-                                        "Taverna e nova profissão, taverneiro: ao entardecer, os moradores se reúnem para beber e conversar, o que melhora o ânimo da colônia.",
-                                        "Visitantes: viajantes chegam à taverna de tempos em tempos. Muitos têm talento para uma profissão e trabalham mais rápido nela. Um clique com o botão direito abre a ficha, onde é possível contratá-los com moedas de ouro.",
-                                        "A taverna tem três níveis: cada um traz mais mesas, mais ânimo, lugar para mais visitantes e espaço para mais moradores.",
-                                        "Mina: o minerador procura um lugar para a escada em uma área maior e não abre a mina no meio da estrada.",
-                                        "Painel de administração: abrir, refazer ou retirar as estradas na hora e chamar um visitante.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda. As colônias existentes continuam funcionando."
                                     ]
                       }

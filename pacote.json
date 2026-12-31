@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.31.0",
+    "versao":  "1.32.0",
     "data":  "2026-12-31",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.39",
+                     "versao":  "0.40",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1357518,
-                     "sha256":  "02fbd4f6c09b8d37f103c1bb9be5cbd31299959a36f9ca4131dcf0d69dd6ee47"
+                     "tamanho":  1382239,
+                     "sha256":  "79fd91fd862e69289709f4d9d7955925f6703f979314f109e460a84f47c8fa88"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,15 @@
                      "sha256":  "92d823f1de8077e4b37478732e320ae686677796de1d80d72e84c8d4423f11f5"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.32.0",
+                          "data":  "2026-12-31",
+                          "titulo":  "Pacote de textura Pixel Perfection",
+                          "itens":  [
+                                        "Novo visual opcional para os blocos: Pixel Perfection, criado por XSSheep e comunidade (licença CC BY-SA 4.0). Já vem com o jogo.",
+                                        "Para usar: tecla G, Ajustes, Texturas. O visual padrão continua valendo para quem não mudar."
+                                    ]
+                      },
                       {
                           "versao":  "1.31.0",
                           "data":  "2026-12-31",
@@ -304,22 +313,6 @@
                                         "Novas teclas: Vírgula abre a colônia e Ponto abre o mapa de terrenos.",
                                         "A colônia pode ser consultada sem a prancheta na mão. Ao escolher uma construção, a prancheta que estiver no inventário vai para a mão automaticamente.",
                                         "O mod TerraRPG Classes saiu do pacote, substituído pelo sistema próprio de classes e níveis. Itens que pertenciam a ele deixam de funcionar.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.16.0",
-                          "data":  "2026-12-29",
-                          "titulo":  "Classes e níveis",
-                          "itens":  [
-                                        "Sistema de classes: Guerreiro, Mago, Arqueiro, Pistoleiro e Invocador. A escolha é feita ao entrar no mundo e pode ser trocada quando quiser; cada classe guarda o próprio nível.",
-                                        "Níveis até 150: monstros e chefes concedem experiência, dividida conforme a contribuição de cada jogador no combate.",
-                                        "Personagem (tecla I): pontos de atributo a cada nível, talentos a cada três níveis em três caminhos por classe, com 15 habilidades especiais (teclas F, Q e Y).",
-                                        "Nível mínimo para usar armas, armaduras, acessórios e ferramentas. A descrição de cada item informa a classe e o nível exigidos. Peças acima do nível permanecem com o jogador, sem efeito até que ele alcance o necessário.",
-                                        "Quem já jogava começa no nível correspondente ao último chefe que derrotou.",
-                                        "A mira mostra o nível dos monstros, e o diário (tecla U) indica o nível recomendado para o próximo chefe.",
-                                        "Administração (tecla K, aba Personagem): ligar ou desligar o sistema no mundo e ajustar o ritmo da experiência.",
-                                        "Os valores desta primeira versão serão ajustados conforme o andamento das partidas.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

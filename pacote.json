@@ -1,24 +1,24 @@
 {
     "formato":  1,
-    "versao":  "1.35.0",
-    "data":  "2026-12-31",
+    "versao":  "1.36.0",
+    "data":  "2027-01-01",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
                  {
                      "nome":  "TerraVoxel",
                      "titulo":  "3D Terraria",
-                     "versao":  "0.1.146",
+                     "versao":  "0.1.153",
                      "arquivo":  "mods/TerraVoxel.tmod",
-                     "tamanho":  4192579,
-                     "sha256":  "b24aa2e1b9e29a98cbfcb3022a589abdff25596c8be2020a11aa8362f403907a"
+                     "tamanho":  4444894,
+                     "sha256":  "4aa52191c6d193b5c58476f136801bb91fb256a8e243ff739d32e4fabe4289e1"
                  },
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.43",
+                     "versao":  "0.44",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1392984,
-                     "sha256":  "401d750629a462c3dfe498fd803d201ff4ebfad3af87f3636e531c65aea5b8f0"
+                     "tamanho":  1393767,
+                     "sha256":  "c673e0a2e242e107f9800bcd8bfc9a297dc703c47340abece726d0cd98cc208e"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,21 @@
                      "sha256":  "c58f190bded57f9449ff67c924a5d11cbc96849f5bf8c067611f2e8c95c94673"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.36.0",
+                          "data":  "2027-01-01",
+                          "titulo":  "3D Terraria 0.1.153",
+                          "itens":  [
+                                        "O 3D Terraria, mod original criado por Jacob1Jacob2, chega à versão 0.1.153.",
+                                        "Os ataques dos chefes foram refeitos: todos dão um aviso visual ou sonoro antes de acertar.",
+                                        "Mundo difícil: os minérios agora vêm de quebrar altares com o Pwnhammer, como no Terraria. Os que já existem continuam.",
+                                        "Novo morador, o Desbravador, chega depois do primeiro chefe e vende todas as bússolas. Elas não são mais fabricadas.",
+                                        "Água e lava soltas no ar escoam sozinhas, e portas fechadas seguram a água.",
+                                        "Dá para trocar plataforma por bloco e bloco por plataforma, e pegar tochas e garrafas com o botão direito.",
+                                        "As ferramentas de cobre e a maioria das brocas do mundo difícil alcançam um bloco a menos. As melhores alcançam mais longe.",
+                                        "Textos novos em português."
+                                    ]
+                      },
                       {
                           "versao":  "1.35.0",
                           "data":  "2026-12-31",
@@ -288,16 +303,6 @@
                                         "Pacote reduzido: 3D Terraria, 3D Terraria Pro, High FPS Support e Biome Titles. Itens dos mods que saíram ficam como itens não carregados.",
                                         "Mundos, personagens e configurações são mantidos.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.19.1",
-                          "data":  "2026-12-30",
-                          "titulo":  "Launcher em janela",
-                          "itens":  [
-                                        "O launcher agora abre em janela. Para usar a tela inteira, aperte F11 ou use o botão no canto superior direito.",
-                                        "A preferência escolhida fica salva para as próximas vezes.",
-                                        "Mundos, personagens e configurações do jogo são mantidos."
                                     ]
                       }
                   ]

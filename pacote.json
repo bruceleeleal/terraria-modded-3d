@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.36.0",
+    "versao":  "1.37.0",
     "data":  "2027-01-01",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.44",
+                     "versao":  "0.45",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1393767,
-                     "sha256":  "c673e0a2e242e107f9800bcd8bfc9a297dc703c47340abece726d0cd98cc208e"
+                     "tamanho":  1421948,
+                     "sha256":  "2852036a7d95a23a5bdda648fd493904be1a37735509de60b1df3b74eff65313"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,19 @@
                      "sha256":  "c58f190bded57f9449ff67c924a5d11cbc96849f5bf8c067611f2e8c95c94673"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.37.0",
+                          "data":  "2027-01-01",
+                          "titulo":  "Primeiros passos",
+                          "itens":  [
+                                        "Novidade: primeiros passos. Nove tarefas curtas ensinam o começo do jogo, da escolha da classe até marcar a casa, e cada uma dá uma recompensa.",
+                                        "A tarefa atual aparece no canto superior esquerdo da tela. A lista completa fica na central, na aba Primeiros passos.",
+                                        "Concluir todos os passos rende 30 moedas de reinício.",
+                                        "Quem já jogava e tem alguma habilidade no nível 5 ou mais não precisa fazer os passos.",
+                                        "O quadro dos passos pode ser ocultado nas opções da barra.",
+                                        "Administração: nova aba Ritmo no menu de admin, com tempo de jogo, evolução por hora e causas de morte de cada jogador."
+                                    ]
+                      },
                       {
                           "versao":  "1.36.0",
                           "data":  "2027-01-01",
@@ -288,20 +301,6 @@
                                         "A janela do personagem (tecla I) mostra os dois níveis, com a explicação de cada um ao passar o mouse.",
                                         "A descrição de cada item informa qual dos dois níveis ele pede, em verde quando já é suficiente.",
                                         "Quem já joga começa com o Nível Base igual ao da sua classe mais alta. Nenhum progresso é perdido.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.20.0",
-                          "data":  "2026-12-30",
-                          "titulo":  "Teste aberto, classe no chat e permissões",
-                          "itens":  [
-                                        "Teste aberto: o launcher agora é público e funciona sem código de acesso.",
-                                        "Chat: cada mensagem mostra o ícone e o nome da classe antes do nome de quem escreve.",
-                                        "Permissões: todos entram com a permissão padrão. O painel de administração (tecla K) é exclusivo da administração do servidor.",
-                                        "Para conversar no chat é preciso ter entrado na conta do servidor.",
-                                        "Pacote reduzido: 3D Terraria, 3D Terraria Pro, High FPS Support e Biome Titles. Itens dos mods que saíram ficam como itens não carregados.",
-                                        "Mundos, personagens e configurações são mantidos.",
                                         "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }

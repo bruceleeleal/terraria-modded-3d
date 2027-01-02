@@ -1,7 +1,7 @@
 {
     "formato":  1,
-    "versao":  "1.37.0",
-    "data":  "2027-01-01",
+    "versao":  "1.37.1",
+    "data":  "2027-01-02",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
                  {
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.45",
+                     "versao":  "0.46",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1421948,
-                     "sha256":  "2852036a7d95a23a5bdda648fd493904be1a37735509de60b1df3b74eff65313"
+                     "tamanho":  1422316,
+                     "sha256":  "c11f22340159ac9810aa59895e16ff0a5fc52e56fd063f9142dd30f501245b71"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,15 @@
                      "sha256":  "c58f190bded57f9449ff67c924a5d11cbc96849f5bf8c067611f2e8c95c94673"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.37.1",
+                          "data":  "2027-01-02",
+                          "titulo":  "Estradas da colônia",
+                          "itens":  [
+                                        "Corrigido: ao abrir o servidor, a colônia refazia estradas que já estavam prontas, gastando pedra, e avisava de novo que elas terminaram.",
+                                        "O aviso de estradas prontas agora aparece uma vez, quando a obra pedida termina."
+                                    ]
+                      },
                       {
                           "versao":  "1.37.0",
                           "data":  "2027-01-01",
@@ -289,19 +298,6 @@
                                         "Os efeitos dos itens dos outros jogadores, como o da picareta, agora aparecem para todos.",
                                         "Corrigidos os pontos escuros que apareciam e sumiam na cabeça do personagem.",
                                         "Todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.21.0",
-                          "data":  "2026-12-30",
-                          "titulo":  "Nível Base e Nível de Classe",
-                          "itens":  [
-                                        "Nível Base: sobe com a experiência de qualquer classe e não recomeça ao trocar. Libera ferramentas, armaduras e acessórios.",
-                                        "Nível de Classe: cada classe tem o seu, como antes. Libera as armas e dá os pontos e talentos.",
-                                        "A janela do personagem (tecla I) mostra os dois níveis, com a explicação de cada um ao passar o mouse.",
-                                        "A descrição de cada item informa qual dos dois níveis ele pede, em verde quando já é suficiente.",
-                                        "Quem já joga começa com o Nível Base igual ao da sua classe mais alta. Nenhum progresso é perdido.",
-                                        "Para jogar em grupo, todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }
                   ]

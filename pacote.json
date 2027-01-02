@@ -1,6 +1,6 @@
 {
     "formato":  1,
-    "versao":  "1.37.1",
+    "versao":  "1.38.0",
     "data":  "2027-01-02",
     "tmodloader":  "2026.10.3.1",
     "mods":  [
@@ -15,10 +15,10 @@
                  {
                      "nome":  "Pro3D",
                      "titulo":  "3D Terraria Pro",
-                     "versao":  "0.46",
+                     "versao":  "0.47",
                      "arquivo":  "mods/Pro3D.tmod",
-                     "tamanho":  1422316,
-                     "sha256":  "c11f22340159ac9810aa59895e16ff0a5fc52e56fd063f9142dd30f501245b71"
+                     "tamanho":  1455724,
+                     "sha256":  "13ce833c53057cdcb548ca69a16e51c5b8c99ea84891a4b95c9905e92b696851"
                  },
                  {
                      "nome":  "HighFPSSupport",
@@ -44,6 +44,18 @@
                      "sha256":  "c58f190bded57f9449ff67c924a5d11cbc96849f5bf8c067611f2e8c95c94673"
                  },
     "novidades":  [
+                      {
+                          "versao":  "1.38.0",
+                          "data":  "2027-01-02",
+                          "titulo":  "Mercado entre jogadores",
+                          "itens":  [
+                                        "Novo: a barraca do Mercado, na praça do lobby. Use o botão direito perto dela para comprar e vender itens com outros jogadores.",
+                                        "O Mercado é um só para os dois mundos, e o vendedor não precisa estar conectado. Cada jogador pode ter até 10 anúncios, por 7 dias. Sem comprador, o item volta para o dono.",
+                                        "Cada venda tem taxa de 5%. Metade dela vai para o cofre do servidor, reservado para os próximos eventos.",
+                                        "Itens do mundo difícil só podem ser comprados no Mercado por quem já derrotou a Parede de Carne.",
+                                        "Os nomes dos portais do lobby não aparecem mais por cima dos painéis da tela."
+                                    ]
+                      },
                       {
                           "versao":  "1.37.1",
                           "data":  "2027-01-02",
@@ -277,26 +289,6 @@
                                         "Preços: /tpa e /tpahere custam 50 moedas de prata para quem usa o comando, e só quando o outro aceita.",
                                         "/sethome custa 10 moedas de ouro. /home e /back são gratuitos.",
                                         "O administrador pode expulsar ou banir jogadores pelo menu.",
-                                        "Todos precisam estar nesta versão, inclusive quem hospeda."
-                                    ]
-                      },
-                      {
-                          "versao":  "1.22.0",
-                          "data":  "2026-12-30",
-                          "titulo":  "Grupos, teleporte e personagem no servidor",
-                          "itens":  [
-                                        "Grupo: comando /party ou tecla End. Até 5 jogadores por grupo: acompanhe a vida de cada um e divida a experiência.",
-                                        "A experiência só é dividida entre quem bateu no monstro e com diferença de até 10 níveis. Quem fica parado não recebe.",
-                                        "Personagem guardado no servidor: cada conta nova começa do zero. Quem já joga mantém os itens e o progresso.",
-                                        "Teleporte: /tpa nome, /tpaceitar e /tpnegar. Casa: /sethome e /home. Cada uso custa 50 moedas de prata.",
-                                        "/back volta, de graça, ao lugar do último /tpa ou da última morte.",
-                                        "Dano de queda mais forte: começa acima de 10 blocos e cresce com a altura. O que anula a queda continua valendo.",
-                                        "Ferramentas agora seguem o Nível Base. Usá-las dá experiência, e os níveis antigos viraram experiência de Nível Base.",
-                                        "Janela do personagem: sugestão de atributos e talentos para cada estilo de jogo, com um botão para aplicar.",
-                                        "Texturas dos blocos: opção de usar um pacote do Minecraft que já esteja no computador. O visual padrão continua o mesmo.",
-                                        "Nomes e minimapa: de longe, só aparece quem está no seu grupo. O mapa da tecla M mostra todos.",
-                                        "Os efeitos dos itens dos outros jogadores, como o da picareta, agora aparecem para todos.",
-                                        "Corrigidos os pontos escuros que apareciam e sumiam na cabeça do personagem.",
                                         "Todos precisam estar nesta versão, inclusive quem hospeda."
                                     ]
                       }
